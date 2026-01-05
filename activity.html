@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <h2>
+            Javascript Array Sort
+        </h2>
+        <p>Click the Button to get the array in order.</p>
+        <button onclick="Ascending()"></button>
+        <button onclick="Descending()"></button>
+        <p id="result"></p>
+        <script>
+            var points = [4,1,3,2,8,15,43,85,53,60,79,81,93,132,9,56,86,40,47,98,80,61]
+            document.getElementById("result").innerHTML = points;
+             function Ascending() {
+                points.sort(function(a,b) {return a-b})
+                document.getElementById("result").innerHTML = points;
+             }
+             function Descending() {
+                points.sort(function(a,b) {return b-a})
+                document.getElementById("result").innerHTML = points;
+             }
+        </script>
+    </body>
+</html>
